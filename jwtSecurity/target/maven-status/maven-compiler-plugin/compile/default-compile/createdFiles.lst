@@ -1,0 +1,14 @@
+com/project/demo/security/filters/JWTAuthorizationilter.class
+com/project/demo/service/ClientServiceImpl.class
+com/project/demo/entity/Data.class
+com/project/demo/security/SecurityConfiguration.class
+com/project/demo/controller/DataController.class
+com/project/demo/security/manager/CustomAuthenticationManager.class
+com/project/demo/entity/Client.class
+com/project/demo/service/ClientService.class
+com/project/demo/security/filters/AuthenticationFilter.class
+com/project/demo/security/filters/ExceptionHandlerFilter.class
+com/project/demo/repository/DataRepository.class
+com/project/demo/repository/ClientRepository.class
+com/project/demo/controller/ClientController.class
+com/project/demo/BasicApplication.class

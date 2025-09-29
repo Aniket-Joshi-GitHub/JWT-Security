@@ -1,0 +1,14 @@
+/Users/aniket.joshi/Documents/demo/src/main/java/com/project/demo/BasicApplication.java
+/Users/aniket.joshi/Documents/demo/src/main/java/com/project/demo/controller/ClientController.java
+/Users/aniket.joshi/Documents/demo/src/main/java/com/project/demo/controller/DataController.java
+/Users/aniket.joshi/Documents/demo/src/main/java/com/project/demo/entity/Client.java
+/Users/aniket.joshi/Documents/demo/src/main/java/com/project/demo/entity/Data.java
+/Users/aniket.joshi/Documents/demo/src/main/java/com/project/demo/repository/ClientRepository.java
+/Users/aniket.joshi/Documents/demo/src/main/java/com/project/demo/repository/DataRepository.java
+/Users/aniket.joshi/Documents/demo/src/main/java/com/project/demo/security/SecurityConfiguration.java
+/Users/aniket.joshi/Documents/demo/src/main/java/com/project/demo/security/filters/AuthenticationFilter.java
+/Users/aniket.joshi/Documents/demo/src/main/java/com/project/demo/security/filters/ExceptionHandlerFilter.java
+/Users/aniket.joshi/Documents/demo/src/main/java/com/project/demo/security/filters/JWTAuthorizationilter.java
+/Users/aniket.joshi/Documents/demo/src/main/java/com/project/demo/security/manager/CustomAuthenticationManager.java
+/Users/aniket.joshi/Documents/demo/src/main/java/com/project/demo/service/ClientService.java
+/Users/aniket.joshi/Documents/demo/src/main/java/com/project/demo/service/ClientServiceImpl.java
